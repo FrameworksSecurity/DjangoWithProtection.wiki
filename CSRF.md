@@ -1,4 +1,4 @@
-_In this section, you will learn how to forbid any external web pages, programs, or mobile apps to make an unauthorized POST petition to this web application (MVCBlogdJANGO)._
+_In this section, you will learn how to forbid any external web pages, programs, or mobile apps to make an unauthorized POST petition to this web application (MVCBlogDjango)._
 
 ## Execution
 
