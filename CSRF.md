@@ -64,7 +64,7 @@ _2c. Click on "**blog_post.**"_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/1XGv3zS/nocsrf3.jpg" alt="nocsrf3" border="0"></a>
 
-**_With this project, you avoided that unknown places could make a POST petition to the application._**
+**_With this project, you avoided that unknown or unauthorized programs could make a POST petition to the application._**
 
 ## CSRF Vulnerability 
 
