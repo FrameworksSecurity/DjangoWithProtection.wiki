@@ -50,7 +50,7 @@ _In the previous section, you added a post successfully but it's necessary to ch
 
 <a href="https://ibb.co/Drv5rZ5"><img src="https://i.ibb.co/kmwQmtQ/nocsrf2.jpg" alt="nocsrf2" border="0"></a> 
 
-**_Now you can see the data wasn't from the external app, which indicates the application is protected against CSRF Attacks._**
+**_Now you can see the data wasn't added from the external app, which indicates the application is protected against CSRF Attacks._**
 
 2. Go to http://127.0.0.1/phpmyadmin/ (If the session was closed by inactivity, just log in again by writing in username **_root_** and clicking on "Go").
 
