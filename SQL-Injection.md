@@ -40,6 +40,6 @@ _1c. Click on "**blog_post.**"_
 
 ## Applied Code to Protection
 
-This Web Application is protected against SQL Injection by using [Eloquent](https://laravel.com/docs/9.x/eloquent), an ORM (object-relational mapper) that makes it enjoyable to interact with your database. you can check it on [app-> Http-> Controllers-> PostController.php (Line 33)](https://github.com/FrameworksSecurity/LaravelWithProtection/blob/master/app/Http/Controllers/PostController.php).
+Django’s querysets are protected from SQL injection since their queries are constructed using [query parameterization](https://docs.djangoproject.com/en/4.0/topics/security/). A query’s SQL code is defined separately from the query’s parameters , lines 27 and 28 - [blog-> Controllers-> PostController.py](https://github.com/FrameworksSecurity/DjangoWithProtection/blob/master/blog/Controllers/PostController.py). 
 
-<a href="https://ibb.co/ncT73Vv"><img src="https://i.ibb.co/C7qbJXZ/sqlinjection4.png" alt="sqlinjection4" border="0"></a>
+<a href="https://ibb.co/pfxDyDT"><img src="https://i.ibb.co/Wk69t9X/sqldjangoprotectd4.png" alt="sqldjangoprotectd4" border="0"></a>
