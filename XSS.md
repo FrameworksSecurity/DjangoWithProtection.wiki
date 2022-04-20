@@ -44,6 +44,6 @@ _1c. Click on "**blog_post.**"_
 
 ## Applied code to protection
 
-This Web Application Code uses the double brackets "**{{ }}**" (which are common on Django projects as Templates for XSS protection. On lines 15 and 18, they display the value of what's inside of them and it's sent automatically through a function to prevent these kinds of hacking attacks, you can check it on [blog-> views-> post-> list.html](https://github.com/FrameworksSecurity/DjangoWithProtection/blob/master/blog/views/post/list.html).
+This Web Application Code uses the double brackets "**{{ }}**" which are common on Django projects as Templates for XSS protection. On lines 15 and 18, they display the value of what's inside of them and it's sent automatically through a function to prevent these kinds of hacking attacks, you can check it on [blog-> views-> post-> list.html](https://github.com/FrameworksSecurity/DjangoWithProtection/blob/master/blog/views/post/list.html).
 
 <a href="https://ibb.co/5TfzS4r"><img src="https://i.ibb.co/D4S6vW9/Captura.png" alt="Captura" border="0"></a>
