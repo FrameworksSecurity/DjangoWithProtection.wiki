@@ -12,15 +12,15 @@ _In this section, you're going to learn how to protect a post-type application f
 
 4. You'll see a simple form, write whatever you want on Title Field, and copy the following code on Description Field:
 
-`<script>alert('Hi, Lack of Security');</script>`
+`<script>alert("Hi, Lack of Security");</script>`
 
 _This script should execute a Pop-Up with the message "**Hi, Lack of Security**", which it's not going to happen because the application is protected._
 
-<a href="https://ibb.co/YfTB7jF"><img src="https://i.ibb.co/c2XhcTS/xss1.jpg" alt="xss1" border="0"></a>
+<a href="https://ibb.co/SyGT41k"><img src="https://i.ibb.co/C8Dd3Xj/XSS-Nuevo.jpg" alt="XSS-Nuevo" border="0"></a>
 
 5. Save by clicking on _"**Submit**"._
 
-<a href="https://ibb.co/WGy9KCv"><img src="https://i.ibb.co/dj29KZ4/xssprot1.jpg" alt="xssprot1" border="0"></a>
+<a href="https://ibb.co/jRcKjgc"><img src="https://i.ibb.co/vY75MZ7/XSS-Nuevo-Proteccion.jpg" alt="XSS-Nuevo-Proteccion" border="0"></a>
 
 _As you can see, The Web Application saved the data successfully. The previous code `<script>alert('Hi, Lack of Security');</script>` should have executed a Pop-Up but It was saved as plain text instead._
 
